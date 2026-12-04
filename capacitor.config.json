@@ -1,0 +1,6 @@
+{
+  "appId": "ai.nexuscode.mobile",
+  "appName": "NEXUS CODE AI",
+  "webDir": "dist",
+  "androidScheme": "https"
+}
